@@ -1,7 +1,7 @@
 // server/middleware/timeLock.js
 
 // 🔧 DEV MODE (set false before final submission)
-const DEV_MODE = false;
+const DEV_MODE = true;
 
 // Midnight window
 const START_HOUR = 0; // 12 AM
